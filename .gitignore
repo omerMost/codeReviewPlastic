@@ -1,0 +1,23 @@
+# Python/generated cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller outputs
+build/
+dist/
+*.spec
+
+# Local machine/user state
+plastic_tool_config.json
+installed/
+.claude/
+.plastic/
+
+# Generated review/output samples
+omerP/
